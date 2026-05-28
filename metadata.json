@@ -1,0 +1,6 @@
+{
+  "name": "Swami Seva",
+  "description": "An interactive digital platform for Swami Seva featuring Gau Seva, free hospital meals, sustainable ecosystem projects, and an AI-enabled WhatsApp helper for direct purchasing and support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
